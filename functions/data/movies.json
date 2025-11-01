@@ -1,0 +1,44 @@
+[
+  {
+    "id": "disney-1",
+    "title": "The Lion King",
+    "release_date": "1994-06-24",
+    "overview": "A young lion prince flees his kingdom after the murder of his father, only to learn the true meaning of responsibility and bravery.",
+    "poster": "/posters/the-lion-king.png"
+  },
+  {
+    "id": "disney-2",
+    "title": "Aladdin",
+    "release_date": "1992-11-25",
+    "overview": "A street-smart young man discovers a magical lamp and a genie who grants him three wishes, changing his destiny forever.",
+    "poster": "/posters/aladdin.png"
+  },
+  {
+    "id": "disney-3",
+    "title": "Frozen",
+    "release_date": "2013-11-27",
+    "overview": "When the kingdom is trapped in eternal winter, Anna teams up with an iceman to find her sister Elsa and save their home.",
+    "poster": "/posters/frozen.png"
+  },
+  {
+    "id": "disney-4",
+    "title": "Moana",
+    "release_date": "2016-11-23",
+    "overview": "A sea-loving teenager sets sail on a daring mission to save her people and finds her own identity in the process.",
+    "poster": "/posters/moana.png"
+  },
+  {
+    "id": "disney-5",
+    "title": "Beauty and the Beast",
+    "release_date": "1991-11-22",
+    "overview": "A bright young woman strikes a deal with a terrifying prince whose true nature is hidden behind a monstrous exterior.",
+    "poster": "/posters/beauty-and-the-beast.png"
+  },
+  {
+    "id": "disney-6",
+    "title": "Toy Story",
+    "release_date": "1995-11-22",
+    "overview": "Toys come to life when humans aren't around \u2014 an adventurous cowboy and a clever spaceman must reconcile their rivalry.",
+    "poster": "/posters/toy-story.png"
+  }
+]
